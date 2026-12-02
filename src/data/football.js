@@ -155,6 +155,13 @@ export const footballPlayers = [
 ];
 
 export const pastFootballMatches = [
+    {
+    team1: "Mustafabad FC",
+    team2: "Bemina FC",
+    date: "November 29, 2026",
+    venue: "Yetty Sports Turf",
+    result: "11 - 17",
+  },
      {
     team1: "Mustafabad FC",
     team2: "Qamarwari FC",
